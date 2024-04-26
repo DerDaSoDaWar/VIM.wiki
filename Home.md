@@ -20,4 +20,6 @@ q - small - quit
 
 # Vim Configuration
 
-set number "Zeilennummer anzeigen"
+set number "Show Linenumer
+set relativenumber "Show Numers relativ to cursor
+set number relativenumber "hybrid mode both relativ number and linenumber are shown
