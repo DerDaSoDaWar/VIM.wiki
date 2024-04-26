@@ -14,3 +14,10 @@ q - small - quit
 
 ## VIM Commands helper
 ! 
+
+## Navigation Commands
+
+
+# Vim Configuration
+
+set number "Zeilennummer anzeigen"
