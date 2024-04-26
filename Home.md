@@ -2,32 +2,31 @@
 
 ## Main Modes
 
-- Normal Mode
-- Insert Mode
-- Line Mode
-
-
+- Normal Mode <br>
+- Insert Mode <br>
+- Line Mode <br>
+<br>
 # VIM Commands
 
-w - small - save
-q - small - quit
-
+w - small - save <br>
+q - small - quit <br>
+<br>
 ## VIM Commands helper
 ! 
 
 ## Navigation Commands
-H - Left
-J - Down
-K - Up
-L - Right
-ctrl+f  move forward
-ctrl+b move backward page
+H - Left <br>
+J - Down <br>
+K - Up <br>
+L - Right <br>
+ctrl+f  move forward <br>
+ctrl+b move backward page <br>
 
-w - ein Wort weiter
-W nächster Buchstabe nach Whitespace
+w - ein Wort weiter <br>
+W nächster Buchstabe nach Whitespace <br>
 
 # Vim Configuration
 
 set number "Show Linenumer <br>
-set relativenumber "Show Numers relativ to cursor
-set number relativenumber "hybrid mode both relativ number and linenumber are shown
+set relativenumber "Show Numers relativ to cursor <br>
+set number relativenumber "hybrid mode both relativ number and linenumber are shown <br>
