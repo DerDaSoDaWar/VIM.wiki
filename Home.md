@@ -24,6 +24,8 @@ ctrl+b move backward page <br>
 
 w - ein Wort weiter <br>
 W nächster Buchstabe nach Whitespace <br>
+b - ein Wort zurück <br>
+B - Ein Wort zurück
 
 # Vim Configuration
 
