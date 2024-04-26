@@ -27,10 +27,12 @@ W nächster Buchstabe nach Whitespace <br>
 b - ein Wort zurück <br>
 B - Ein Wort zurück <br>
 1gg - beginning of the file <br>
-$G - last line
+$G - last line <br>
 
-5gg - um in Zeile 5 zu springen
-5G - um in Zeile 5 zu springen
+5gg - um in Zeile 5 zu springen <br>
+5G - um in Zeile 5 zu springen <br>
+0 - am Anfang Zeile <br>
+$ - am Ende der Zeile <br>
 
 # Vim Configuration
 
