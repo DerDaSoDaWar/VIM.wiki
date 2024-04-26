@@ -30,3 +30,7 @@ W nächster Buchstabe nach Whitespace <br>
 set number "Show Linenumer <br>
 set relativenumber "Show Numers relativ to cursor <br>
 set number relativenumber "hybrid mode both relativ number and linenumber are shown <br>
+
+# Eclipse
+hybrid und relative numbers link: https://codeyarns.wordpress.com/2015/05/21/how-to-get-relative-line-numbers-in-eclipse/ <br>
+
