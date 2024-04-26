@@ -16,7 +16,11 @@ q - small - quit
 ! 
 
 ## Navigation Commands
-
+H - Left
+J - Down
+K - Up
+L - Right
+strl+f  move forward
 
 # Vim Configuration
 
