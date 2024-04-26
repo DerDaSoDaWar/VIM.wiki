@@ -29,6 +29,9 @@ B - Ein Wort zurück <br>
 1gg - beginning of the file <br>
 $G - last line
 
+5gg - um in Zeile 5 zu springen
+5G - um in Zeile 5 zu springen
+
 # Vim Configuration
 
 set number "Show Linenumer <br>
