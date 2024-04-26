@@ -20,7 +20,8 @@ H - Left
 J - Down
 K - Up
 L - Right
-strl+f  move forward
+ctrl+f  move forward
+ctrl+b move backward page
 
 # Vim Configuration
 
