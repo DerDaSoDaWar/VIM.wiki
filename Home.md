@@ -23,6 +23,9 @@ L - Right
 ctrl+f  move forward
 ctrl+b move backward page
 
+w - ein Wort weiter
+W nächster Buchstabe nach Whitespace
+
 # Vim Configuration
 
 set number "Show Linenumer
