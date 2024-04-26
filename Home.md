@@ -28,6 +28,6 @@ W nächster Buchstabe nach Whitespace
 
 # Vim Configuration
 
-set number "Show Linenumer
+set number "Show Linenumer <b>
 set relativenumber "Show Numers relativ to cursor
 set number relativenumber "hybrid mode both relativ number and linenumber are shown
