@@ -33,6 +33,7 @@ $G - last line <br>
 5G - um in Zeile 5 zu springen <br>
 0 - am Anfang Zeile <br>
 $ - am Ende der Zeile <br>
+^- erster Character <br>
 :100 um in Zeile 100 über line mode zu springen <br>
 ctrl+g welche Zeile + Cursor Postion + Max Zeilen ausgabe <br>
 g+ctrl+g gibt Informationen über Character Count und Word count
