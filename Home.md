@@ -33,13 +33,17 @@ $G - last line <br>
 5G - um in Zeile 5 zu springen <br>
 0 - am Anfang Zeile <br>
 $ - am Ende der Zeile <br>
-:100 um in Zeile 100 über line mode zu springen
+:100 um in Zeile 100 über line mode zu springen <br>
+ctrl+g welche Zeile + Cursor Postion + Max Zeilen ausgabe <br>
+g+ctrl+g gibt Informationen über Character Count und Word count
 
 # Vim Configuration
 
 set number "Show Linenumer <br>
 set relativenumber "Show Numers relativ to cursor <br>
 set number relativenumber "hybrid mode both relativ number and linenumber are shown <br>
+set ruler "Lineal ist um Unten zu zeigen in bei welchem Wort man ist <br>
+set xyz! "das Ausrufezeichen ist für toogle on off <br>
 
 # Eclipse
 hybrid und relative numbers link: https://codeyarns.wordpress.com/2015/05/21/how-to-get-relative-line-numbers-in-eclipse/ <br>
