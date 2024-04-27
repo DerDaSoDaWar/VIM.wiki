@@ -22,8 +22,10 @@ L - Right <br>
 ctrl+f  move forward <br>
 ctrl+b move backward page <br>
 
-w - ein Wort weiter <br>
+w - ein Wort weiter und cursor am Anfang des Wortes <br>
 W nächster Buchstabe nach Whitespace <br>
+e - ein Wort weiter aber cursor am Ende des Wortes <br>
+E - ein Wort weiter Trennung bei Whitespace aber am Ende <br>
 b - ein Wort zurück <br>
 B - Ein Wort zurück <br>
 1gg - beginning of the file <br>
