@@ -55,4 +55,9 @@ hybrid und relative numbers link: https://codeyarns.wordpress.com/2015/05/21/how
 
 x - auf dem Cursor löschen <br>
 X - vor dem Cursor löschen <br>
+
+D - Deletionmode hier kann man alle navigationcommands benutzen um damit auch zu löschen. Beispiele: <br>
 dw - delete word.  "d" steht scheinbar generel für deletemode <br>
+dj,dk,dl,dh um in die entsprechende Richtung zu löschen <br>
+d0 um vom Anfang bis zur aktuellen Cursor Position alles zu löschen <br>
+
