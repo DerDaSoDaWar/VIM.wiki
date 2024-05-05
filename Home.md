@@ -61,3 +61,6 @@ dw - delete word.  "d" steht scheinbar generel für deletemode <br>
 dj,dk,dl,dh um in die entsprechende Richtung zu löschen <br>
 d0 um vom Anfang bis zur aktuellen Cursor Position alles zu löschen <br>
 
+## Help
+:help <br>
+
