@@ -51,3 +51,8 @@ set xyz! "das Ausrufezeichen ist für toogle on off <br>
 # Eclipse
 hybrid und relative numbers link: https://codeyarns.wordpress.com/2015/05/21/how-to-get-relative-line-numbers-in-eclipse/ <br>
 
+## VIM Deleting
+
+x - auf dem Cursor löschen <br>
+X - vor dem Cursor löschen <br>
+dw - delete word.  "d" steht scheinbar generel für deletemode <br>
