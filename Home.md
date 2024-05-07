@@ -52,6 +52,8 @@ set xyz! "das Ausrufezeichen ist für toogle on off <br>
 hybrid und relative numbers link: https://codeyarns.wordpress.com/2015/05/21/how-to-get-relative-line-numbers-in-eclipse/ <br>
 
 ## VIM Deleting
+wenn ein Text gelöscht wird, wird er eigentlich ausgeschnitten und ist im "Default" Register <br>
+gespeichert.
 
 x - auf dem Cursor löschen <br>
 X - vor dem Cursor löschen <br>
@@ -60,6 +62,7 @@ D - Deletionmode hier kann man alle navigationcommands benutzen um damit auch zu
 dw - delete word.  "d" steht scheinbar generel für deletemode <br>
 dj,dk,dl,dh um in die entsprechende Richtung zu löschen <br>
 d0 um vom Anfang bis zur aktuellen Cursor Position alles zu löschen <br>
+
 
 ## Help
 :help <br>
