@@ -73,6 +73,7 @@ kopieren ist in vim yenk, also y <br>
 paste ist put <br>
 <br>
 y ist kopieren, also kann man auch yw für word kopieren benutzen. <br>
+yy ist kopieren der aktuellen Zeile <br>
 
 
 ## Help
