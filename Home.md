@@ -74,6 +74,9 @@ paste ist put <br>
 <br>
 y ist kopieren, also kann man auch yw für word kopieren benutzen. <br>
 yy ist kopieren der aktuellen Zeile <br>
+4yy um mehrere Zeilen zu kopieren<br>
+u um etwas Rückgängig zu machen <br>
+ctrl+r ist redo <br>
 
 
 ## Help
