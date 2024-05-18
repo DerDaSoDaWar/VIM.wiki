@@ -77,6 +77,14 @@ yy ist kopieren der aktuellen Zeile <br>
 4yy um mehrere Zeilen zu kopieren<br>
 u um etwas Rückgängig zu machen <br>
 ctrl+r ist redo <br>
+<br>
+# Register Types
+unnamed ""  holds text from d,c,s,x and y operations <br>
+number  "0" "1" bis 9  <br>
+- 0 holds the last text yanked<br>
+- 1 holds the last text d(delete) or c(changed)
+mit jeden delete oder change ändern sie sich <br>
+named <br>
 
 
 ## Help
