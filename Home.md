@@ -68,6 +68,12 @@ d0 um vom Anfang bis zur aktuellen Cursor Position alles zu löschen <br>
 p - fügt auf dem Cursor ein <br>
 P - für vor dem Cursor ein <br>
 
+Löschen ist immer! cut delete = cut <br>
+kopieren ist in vim yenk, also y <br>
+paste ist put <br>
+<br>
+y ist kopieren, also kann man auch yw für word kopieren benutzen. <br>
+
 
 ## Help
 :help <br>
