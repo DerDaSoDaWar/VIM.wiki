@@ -85,6 +85,8 @@ number  "0" "1" bis 9  <br>
 - 1 holds the last text d(delete) or c(changed)
 mit jeden delete oder change ändern sie sich <br>
 named <br>
+:reg " um Register anzeigen zu lassen <br>
+
 
 
 ## Help
