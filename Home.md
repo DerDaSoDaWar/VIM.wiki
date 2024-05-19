@@ -67,7 +67,9 @@ d0 um vom Anfang bis zur aktuellen Cursor Position alles zu löschen <br>
 
 p - fügt auf dem Cursor ein <br>
 P - für vor dem Cursor ein <br>
-1p - um aus Register 1 den Text einzufügen. 1-9 Register gibt es
+"6p - um aus Register 6 den Text einzufügen. 1-9 Register gibt es <br>
+ohne " also 6p würde 6 mal einfach einfügen " ist absolut elementar für Register <br>
+
 
 Löschen ist immer! cut delete = cut <br>
 kopieren ist in vim yenk, also y <br>
