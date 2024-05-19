@@ -67,6 +67,7 @@ d0 um vom Anfang bis zur aktuellen Cursor Position alles zu löschen <br>
 
 p - fügt auf dem Cursor ein <br>
 P - für vor dem Cursor ein <br>
+1p - um aus Register 1 den Text einzufügen. 1-9 Register gibt es
 
 Löschen ist immer! cut delete = cut <br>
 kopieren ist in vim yenk, also y <br>
