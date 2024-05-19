@@ -83,7 +83,9 @@ ctrl+r ist redo <br>
 # Register Types
 unnamed ""  holds text from d,c,s,x and y operations <br>
 number  "0" "1" bis 9  <br>
-- 0 holds the last text yanked, so only copied. Delete moves will be stored by default
+alphabetical <br>
+### numbered
+- 0 holds always the last text yanked, so only copied. Delete moves will be stored by default
 in the unnamend register<br>
 - 1 holds the last text d(delete) or c(changed)
 mit jeden delete oder change ändern sie sich <br>
