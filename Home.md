@@ -83,7 +83,7 @@ ctrl+r ist redo <br>
 # Register Types
 unnamed ""  holds text from d,c,s,x and y operations <br>
 number  "0" "1" bis 9  <br>
-alphabetical <br>
+alphabetical "a-z <br>
 black hole register "_ <br>
 ### numbered
 - 0 holds always the last text yanked, so only copied. Delete moves will be stored by default
@@ -93,6 +93,11 @@ mit jeden delete oder change ändern sie sich <br>
 named <br>
 <br>
 :reg " um Register anzeigen zu lassen <br>
+:reg a - um den Inhalt von Register a anzeigen zu lassen <br>
+### alphabetical
+storing - is stored for register a with "a and then yy for example.
+appending - is append by using the kapital letter so for register "a it would be "A
+we can use the full alphabet for named register <br>
 
 
 ## Help
