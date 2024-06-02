@@ -103,3 +103,10 @@ we can use the full alphabet for named register <br>
 ## Help
 :help <br>
 
+# Inserting
+
+I - bei den ersten freien Character einsteigen und schreiben. Insert for the first none blank character <br>
+a - nach der aktuellen Cursor position einsteigen zu schreiben.<br>
+A - großes A am Ender der Zeile einsteigen <br>
+
+
