@@ -108,5 +108,7 @@ we can use the full alphabet for named register <br>
 I - bei den ersten freien Character einsteigen und schreiben. Insert for the first none blank character <br>
 a - nach der aktuellen Cursor position einsteigen zu schreiben.<br>
 A - großes A am Ender der Zeile einsteigen <br>
-
+o - new line under the current and start with insert mode <br>
+O - new line upper the current and srart with insert mode <br>
+Zahl eingeben 5, 6, 7 und dann i oder o oder O dann Text eingeben und ESC drücken. Hiernach wird das was eingeben wurde 5, 6 oder 7 mal wiederholt je nachdem welche Zahl man eingeben hat. <br>
 
