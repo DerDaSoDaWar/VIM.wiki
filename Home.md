@@ -122,6 +122,8 @@ cw - das aktuelle Wort wird gelöscht und man steigt im insert modus ein <br>
 # Upper Lower Case
 ~ converts a character from lower to upper case <br>
 g~ converts the whole line <br>
+gUw - Word uppercase <br>
+gU kann genutzt werden für uppercase Methodiken <br>
 
 # Visual Mode
 
