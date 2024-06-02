@@ -112,3 +112,6 @@ o - new line under the current and start with insert mode <br>
 O - new line upper the current and srart with insert mode <br>
 Zahl eingeben 5, 6, 7 und dann i oder o oder O dann Text eingeben und ESC drücken. Hiernach wird das was eingeben wurde 5, 6 oder 7 mal wiederholt je nachdem welche Zahl man eingeben hat. <br>
 
+# Replace Mode
+R - großes R shift R - In Replacement Mode springen
+hier ändert man dann den Text. Der Vorteil im Vergliech zum insert Mode ist das man aktiv überschreibt. Das kann man z.b gut für Kommentare nutzen weil sich die Zeilenlänge nicht ändert <br>
