@@ -115,3 +115,11 @@ Zahl eingeben 5, 6, 7 und dann i oder o oder O dann Text eingeben und ESC drück
 # Replace Mode
 R - großes R shift R - In Replacement Mode springen
 hier ändert man dann den Text. Der Vorteil im Vergliech zum insert Mode ist das man aktiv überschreibt. Das kann man z.b gut für Kommentare nutzen weil sich die Zeilenlänge nicht ändert <br>
+
+# Change Mode
+cw - das aktuelle Wort wird gelöscht und man steigt im insert modus ein <br>
+
+# Upper Lower Case
+~ converts a character from lower to upper case <br>
+g~ converts the whole line <br>
+
