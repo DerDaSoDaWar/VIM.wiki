@@ -123,3 +123,9 @@ cw - das aktuelle Wort wird gelöscht und man steigt im insert modus ein <br>
 ~ converts a character from lower to upper case <br>
 g~ converts the whole line <br>
 
+# Visual Mode
+
+v - enter visual mode <br>
+U - im visual mode kann es genutzt werden um character in lower oder upper case zu verwandeln<br>
+vw + U um das word uppercase zu machen <br>
+
