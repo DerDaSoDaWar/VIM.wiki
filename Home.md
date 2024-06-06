@@ -131,3 +131,7 @@ v - enter visual mode <br>
 U - im visual mode kann es genutzt werden um character in lower oder upper case zu verwandeln<br>
 vw + U um das word uppercase zu machen <br>
 
+# Search
+; - mit Semikolon kann ich die Suche wiederholen <br>
+, - gehe ich rückwärts <br>
+
