@@ -132,6 +132,7 @@ U - im visual mode kann es genutzt werden um character in lower oder upper case 
 vw + U um das word uppercase zu machen <br>
 
 # Search
+f - danach character den man sucht um zu den nächsten Wort zu springen mit diesem Character <br>
 ; - mit Semikolon kann ich die Suche wiederholen <br>
 , - gehe ich rückwärts <br>
 
