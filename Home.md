@@ -133,6 +133,7 @@ vw + U um das word uppercase zu machen <br>
 
 # Search
 f - danach character den man sucht um zu den nächsten Wort zu springen mit diesem Character <br>
+2f oder auch 5f ist ebenfalls möglich um zum 2ten oder 5ten auftreten des characters zu springen <br>
 ; - mit Semikolon kann ich die Suche wiederholen <br>
 , - gehe ich rückwärts <br>
 
