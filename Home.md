@@ -63,6 +63,8 @@ dw - delete word.  "d" steht scheinbar generel für deletemode <br>
 dj,dk,dl,dh um in die entsprechende Richtung zu löschen <br>
 d0 um vom Anfang bis zur aktuellen Cursor Position alles zu löschen <br>
 
+dt - delete until Beispiel dtw löscht alles bis zum nächsten w <br>
+
 ## Cutting, Copy Paste
 
 p - fügt auf dem Cursor ein <br>
@@ -136,4 +138,7 @@ f - danach character den man sucht um zu den nächsten Wort zu springen mit dies
 2f oder auch 5f ist ebenfalls möglich um zum 2ten oder 5ten auftreten des characters zu springen <br>
 ; - mit Semikolon kann ich die Suche wiederholen <br>
 , - gehe ich rückwärts <br>
+/ - und dann den Namen.  /and springt z.b zum nächsten auftreten von and <br>
+n - wenn suche aktiv dann springe zum nächsten. <br>
+N - suche zurückspringen mit großem N <br>
 
