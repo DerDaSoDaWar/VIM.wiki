@@ -142,3 +142,10 @@ f - danach character den man sucht um zu den nächsten Wort zu springen mit dies
 n - wenn suche aktiv dann springe zum nächsten. <br>
 N - suche zurückspringen mit großem N <br>
 
+
+# Neovim - Plugins
+
+Lazzy = plugin Manager https://github.com/folke/lazy.nvim
+
+Render-Markdown.nvim https://github.com/MeanderingProgrammer/render-markdown.nvim
+
